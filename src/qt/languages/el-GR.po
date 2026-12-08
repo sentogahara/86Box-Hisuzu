@@ -6247,3 +6247,6 @@ msgstr ""
 
 msgid "OpenAL Soft on %1"
 msgstr ""
+
+msgid "Hardware Monitor"
+msgstr ""
