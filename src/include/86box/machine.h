@@ -1553,6 +1553,10 @@ extern int             machine_at_ma30d_init(const machine_t *);
 
 /* i440EX */
 #ifdef EMU_DEVICE_H
+extern const device_t  acerv65ma_device;
+#endif
+extern int             machine_at_acerv65ma_init(const machine_t *);
+#ifdef EMU_DEVICE_H
 extern const device_t  in440ex_device;
 #endif
 extern int             machine_at_in440ex_init(const machine_t *);
